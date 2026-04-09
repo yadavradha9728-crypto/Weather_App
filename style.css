@@ -1,0 +1,171 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    overflow: hidden;
+    background: linear-gradient(135deg, #6a82fb, #fc5c7d);
+}
+
+/* particles */
+#particles-js {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+}
+
+/* sidebar */
+.city-list {
+    position: fixed;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255,255,255,0.1);
+    padding: 15px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    color: white;
+    z-index: 2;
+}
+
+.city-list p {
+    cursor: pointer;
+    margin: 6px 0;
+}
+
+.city-list p:hover {
+    color: #00c6ff;
+}
+
+/* main card */
+.container {
+    position: relative;
+    z-index: 2;
+    width: 320px;
+    margin: auto;
+    margin-top: 120px;
+    padding: 25px;
+    text-align: center;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(15px);
+    color: white;
+}
+
+/* search */
+.search-box {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+}
+
+button {
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    background: #00c6ff;
+    color: white;
+    cursor: pointer;
+}
+
+/* weather */
+.weather-box {
+    margin-top: 20px;
+}
+.city-list b {
+    display: block;
+    margin-top: 10px;
+    color: #00c6ff;
+}
+.city-list {
+    max-height: 80vh;
+    overflow-y: auto;
+}
+.city-list::-webkit-scrollbar {
+    width: 5px;
+}
+
+.city-list::-webkit-scrollbar-thumb {
+    background: #00c6ff;
+    border-radius: 10px;
+}
+.clouds {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.cloud {
+    position: absolute;
+    width: 250px;
+    height: 100px;
+    background: white;
+    border-radius: 100px;
+    opacity: 0.2;
+    filter: blur(10px);
+    animation: moveClouds linear infinite;
+}
+
+.cloud::before,
+.cloud::after {
+    content: '';
+    position: absolute;
+    background: white;
+    border-radius: 50%;
+}
+
+.cloud::before {
+    width: 120px;
+    height: 120px;
+    top: -50px;
+    left: 40px;
+}
+
+.cloud::after {
+    width: 140px;
+    height: 140px;
+    top: -70px;
+    right: 40px;
+}
+
+.cloud:nth-child(1) { top: 20%; animation-duration: 40s; }
+.cloud:nth-child(2) { top: 50%; animation-duration: 60s; }
+.cloud:nth-child(3) { top: 75%; animation-duration: 50s; }
+
+@keyframes moveClouds {
+    0% { left: -300px; }
+    100% { left: 110%; }
+}
+/* 📱 MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+
+    .container {
+        width: 90%;
+        margin-top: 50px;
+    }
+
+    .city-list {
+        position: fixed;
+        bottom: 0;
+        top: auto;
+        left: 0;
+        width: 100%;
+        height: 120px;
+
+        display: flex;
+        overflow-x: auto;
+        overflow-y: hidden;
+    }
+
+    .city-list p {
+        margin: 10px;
+        white-space: nowrap;
+    }
+}

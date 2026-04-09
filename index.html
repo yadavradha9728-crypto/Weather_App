@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Weather App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="clouds">
+  <div class="cloud"></div>
+  <div class="cloud"></div>
+  <div class="cloud"></div>
+</div>
+
+<div id="particles-js"></div>
+
+<!-- 🌆 CITY LIST -->
+<div class="city-list">
+<h3>🇮🇳 Cities</h3>
+<h1 id="icon">🌤️</h1>
+
+<b>A</b>
+<p onclick="getWeather('Agra')">Agra</p>
+<p onclick="getWeather('Ahmedabad')">Ahmedabad</p>
+<p onclick="getWeather('Amritsar')">Amritsar</p>
+<p onclick="getWeather('Aurangabad')">Aurangabad</p>
+
+<b>B</b>
+<p onclick="getWeather('Bareilly')">Bareilly</p>
+<p onclick="getWeather('Bangalore')">Bangalore</p>
+<p onclick="getWeather('Bhopal')">Bhopal</p>
+<p onclick="getWeather('Bhubaneswar')">Bhubaneswar</p>
+
+<b>C</b>
+<p onclick="getWeather('Chennai')">Chennai</p>
+<p onclick="getWeather('Chandigarh')">Chandigarh</p>
+<p onclick="getWeather('Coimbatore')">Coimbatore</p>
+
+<b>D</b>
+<p onclick="getWeather('Delhi')">Delhi</p>
+<p onclick="getWeather('Dehradun')">Dehradun</p>
+
+<b>G</b>
+<p onclick="getWeather('Goa')">Goa</p>
+<p onclick="getWeather('Guwahati')">Guwahati</p>
+<p onclick="getWeather('Gwalior')">Gwalior</p>
+
+<b>H</b>
+<p onclick="getWeather('Hyderabad')">Hyderabad</p>
+<p onclick="getWeather('Haridwar')">Haridwar</p>
+
+<b>I</b>
+<p onclick="getWeather('Indore')">Indore</p>
+
+<b>J</b>
+<p onclick="getWeather('Jaipur')">Jaipur</p>
+<p onclick="getWeather('Jammu')">Jammu</p>
+<p onclick="getWeather('Jamshedpur')">Jamshedpur</p>
+
+<b>K</b>
+<p onclick="getWeather('Kanpur')">Kanpur</p>
+<p onclick="getWeather('Kolkata')">Kolkata</p>
+<p onclick="getWeather('Kochi')">Kochi</p>
+
+<b>L</b>
+<p onclick="getWeather('Lucknow')">Lucknow</p>
+<p onclick="getWeather('Ludhiana')">Ludhiana</p>
+<p onclick="getWeather('Leh')">Leh</p>
+
+<b>M</b>
+<p onclick="getWeather('Mumbai')">Mumbai</p>
+<p onclick="getWeather('Mysore')">Mysore</p>
+<p onclick="getWeather('Madurai')">Madurai</p>
+
+<b>P</b>
+<p onclick="getWeather('Patna')">Patna</p>
+<p onclick="getWeather('Pune')">Pune</p>
+
+<b>R</b>
+<p onclick="getWeather('Ranchi')">Ranchi</p>
+<p onclick="getWeather('Rajkot')">Rajkot</p>
+
+<b>S</b>
+<p onclick="getWeather('Surat')">Surat</p>
+<p onclick="getWeather('Srinagar')">Srinagar</p>
+<p onclick="getWeather('Shillong')">Shillong</p>
+
+<b>V</b>
+<p onclick="getWeather('Varanasi')">Varanasi</p>
+<p onclick="getWeather('Vadodara')">Vadodara</p>
+
+</div>
+
+<!-- 🌦 MAIN UI -->
+<div class="container">
+    <h1>🌦 Weather App</h1>
+
+    <div class="search-box">
+        <input type="text" id="cityInput" placeholder="Enter city">
+        <button onclick="searchWeather()">🔍</button>
+    </div>
+
+    <div class="weather-box">
+        <h2 id="cityName">--</h2>
+        <h1 id="temp">--°C</h1>
+        <p id="desc">--</p>
+        <p id="humidity">Humidity: --%</p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+
+<script>
+particlesJS("particles-js", {
+  particles: {
+    number: { value: 70 },
+    size: { value: 3 },
+    move: { speed: 1 },
+    line_linked: { enable: true }
+  }
+});
+</script>
+
+</body>
+</html>
